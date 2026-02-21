@@ -1,0 +1,278 @@
+/* ========================================
+   FORM COMPONENTS
+   ======================================== */
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.form-input-wrapper {
+    position: relative;
+}
+
+.form-input {
+    width: 100%;
+    padding: 13px 16px;
+    padding-inline-start: 44px;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    color: var(--text);
+    background: var(--surface);
+    transition: all var(--transition);
+}
+
+.form-input:focus {
+    border-color: var(--secondary);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-input.error {
+    border-color: var(--error);
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.form-input.success {
+    border-color: var(--success);
+}
+
+.form-input-icon {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 14px;
+    color: var(--text-lighter);
+    font-size: 0.95rem;
+    pointer-events: none;
+}
+
+[dir="ltr"] .form-input-icon {
+    right: auto;
+    left: 14px;
+}
+
+/* Password Toggle */
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 14px;
+    color: var(--text-lighter);
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: color var(--transition);
+    background: none;
+    border: none;
+    padding: 4px;
+}
+
+[dir="ltr"] .password-toggle {
+    left: auto;
+    right: 14px;
+}
+
+.password-toggle:hover { color: var(--secondary); }
+
+/* Error Messages */
+.form-error {
+    font-size: 0.78rem;
+    color: var(--error);
+    margin-top: 4px;
+    display: none;
+    align-items: center;
+    gap: 4px;
+    animation: slideDown 0.3s ease;
+}
+
+.form-error.show { display: flex; }
+
+/* Select */
+.form-select {
+    width: 100%;
+    padding: 13px 16px;
+    padding-inline-start: 44px;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    color: var(--text);
+    background: var(--surface);
+    transition: all var(--transition);
+    appearance: none;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236B7280' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: left 14px center;
+}
+
+[dir="ltr"] .form-select {
+    background-position: right 14px center;
+}
+
+.form-select:focus {
+    border-color: var(--secondary);
+    background-color: var(--white);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Checkbox */
+.form-checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.form-checkbox {
+    width: 18px;
+    height: 18px;
+    border: 1.5px solid var(--border);
+    border-radius: 4px;
+    appearance: none;
+    cursor: pointer;
+    transition: all var(--transition);
+    flex-shrink: 0;
+    margin-top: 2px;
+    position: relative;
+}
+
+.form-checkbox:checked {
+    background: var(--secondary);
+    border-color: var(--secondary);
+}
+
+.form-checkbox:checked::after {
+    content: '\2713';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 900;
+}
+
+.form-checkbox-label {
+    font-size: 0.82rem;
+    color: var(--text-light);
+    line-height: 1.5;
+}
+
+.form-checkbox-label a {
+    color: var(--secondary);
+    font-weight: 600;
+}
+
+.form-checkbox-label a:hover {
+    text-decoration: underline;
+}
+
+/* Form Row */
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.form-row .form-checkbox-group { margin-bottom: 0; }
+
+.forgot-link {
+    font-size: 0.82rem;
+    color: var(--secondary);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.forgot-link:hover { text-decoration: underline; }
+
+/* Auth Submit Button */
+.auth-submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, var(--secondary), #60A5FA);
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: var(--radius-md);
+    transition: all var(--transition);
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.25);
+}
+
+.auth-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+}
+
+/* Auth Divider */
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+.auth-divider span {
+    font-size: 0.8rem;
+    color: var(--text-lighter);
+    white-space: nowrap;
+}
+
+/* Google Auth Button */
+.google-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--white);
+    transition: all var(--transition);
+}
+
+.google-btn:hover {
+    background: var(--surface);
+    border-color: var(--text-lighter);
+}
+
+.google-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Auth Switch Link */
+.auth-switch {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.auth-switch a {
+    color: var(--secondary);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.auth-switch a:hover { text-decoration: underline; }

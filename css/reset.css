@@ -1,0 +1,61 @@
+/* ========================================
+   CSS RESET & BASE ELEMENTS
+   ======================================== */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    font-family: var(--font-ar);
+    color: var(--text);
+    background: var(--surface);
+    line-height: 1.7;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+[dir="ltr"] body {
+    font-family: var(--font-en-body);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color var(--transition);
+}
+
+ul, ol {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    background: transparent;
+}
+
+input, select, textarea {
+    font-family: inherit;
+    outline: none;
+    border: none;
+}
+
+::selection {
+    background: rgba(59, 130, 246, 0.2);
+    color: var(--text);
+}

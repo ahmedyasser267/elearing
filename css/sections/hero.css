@@ -1,0 +1,324 @@
+/* ========================================
+   HERO SECTION — Light Theme
+   ======================================== */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #EFF6FF 0%, #F0F9FF 40%, #FFFFFF 100%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding-top: var(--navbar-height);
+}
+
+.hero-mesh {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 80% 60% at 70% 40%, rgba(59, 130, 246, 0.06) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 80% at 20% 60%, rgba(232, 168, 56, 0.04) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 80% 80%, rgba(99, 102, 241, 0.04) 0%, transparent 60%);
+    animation: meshMove 15s ease-in-out infinite alternate;
+}
+
+.hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.hero-content {
+    color: var(--text);
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    background: rgba(59, 130, 246, 0.08);
+    border: 1px solid rgba(59, 130, 246, 0.15);
+    border-radius: var(--radius-full);
+    color: var(--secondary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.hero-title {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 900;
+    line-height: 1.25;
+    margin-bottom: 20px;
+    color: var(--primary);
+    animation: fadeInUp 0.8s ease 0.1s forwards;
+    opacity: 0;
+}
+
+[dir="ltr"] .hero-title {
+    font-family: var(--font-en-heading);
+}
+
+.hero-title .text-gradient {
+    background: linear-gradient(135deg, var(--accent), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    line-height: 1.9;
+    margin-bottom: 32px;
+    max-width: 520px;
+    animation: fadeInUp 0.8s ease 0.2s forwards;
+    opacity: 0;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 40px;
+    animation: fadeInUp 0.8s ease 0.3s forwards;
+    opacity: 0;
+    flex-wrap: wrap;
+}
+
+.hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    animation: fadeInUp 0.8s ease 0.4s forwards;
+    opacity: 0;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-light);
+    font-size: 0.85rem;
+}
+
+.trust-item i {
+    color: var(--secondary);
+    font-size: 1rem;
+}
+
+/* Hero Illustration — Real Image */
+.hero-illustration {
+    position: relative;
+    height: 480px;
+    animation: fadeInUp 1s ease 0.3s forwards;
+    opacity: 0;
+}
+
+.hero-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-image-wrapper img {
+    width: 380px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+    box-shadow: 0 20px 60px rgba(59, 130, 246, 0.12);
+    border: 3px solid rgba(59, 130, 246, 0.1);
+}
+
+/* Keep old student for fallback but hide */
+.hero-student { display: none; }
+
+/* Floating UI Cards */
+.float-card {
+    position: absolute;
+    background: var(--white);
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    animation: floatCard 4s ease-in-out infinite;
+    border: 1px solid var(--border-light);
+    z-index: 3;
+}
+
+.float-card-progress {
+    top: 30px;
+    right: -10px;
+    min-width: 180px;
+    animation-delay: 0s;
+}
+
+[dir="ltr"] .float-card-progress {
+    right: auto;
+    left: -10px;
+}
+
+.float-card-progress .fc-label {
+    font-size: 0.7rem;
+    color: var(--text-light);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.float-card-progress .fc-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.fc-progress-bar {
+    width: 100%;
+    height: 6px;
+    background: var(--border-light);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.fc-progress-fill {
+    height: 100%;
+    width: 72%;
+    background: linear-gradient(90deg, var(--secondary), #60A5FA);
+    border-radius: 3px;
+    transition: width 1.5s ease;
+}
+
+.float-card-cert {
+    bottom: 60px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation-delay: 1s;
+}
+
+[dir="ltr"] .float-card-cert {
+    right: auto;
+    left: 20px;
+}
+
+.float-card-cert .cert-icon {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 0.9rem;
+}
+
+.float-card-cert .cert-text .fc-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.float-card-cert .cert-text .fc-label {
+    font-size: 0.65rem;
+    color: var(--success);
+    font-weight: 600;
+}
+
+.float-card-live {
+    top: 60%;
+    left: -20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    animation-delay: 2s;
+}
+
+[dir="ltr"] .float-card-live {
+    left: auto;
+    right: -20px;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--error);
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+}
+
+.float-card-live .fc-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.float-card-live .fc-label {
+    font-size: 0.65rem;
+    color: var(--text-light);
+}
+
+/* Hero Stats Bar — Light */
+.hero-stats {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid var(--border);
+    z-index: 3;
+}
+
+.hero-stats .container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 24px;
+}
+
+.stat-item {
+    text-align: center;
+    color: var(--text);
+    position: relative;
+}
+
+.stat-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10%;
+    height: 80%;
+    width: 1px;
+    background: var(--border);
+}
+
+[dir="ltr"] .stat-item:not(:last-child)::after {
+    left: auto;
+    right: 0;
+}
+
+.stat-number {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-top: 4px;
+}

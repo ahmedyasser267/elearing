@@ -1,0 +1,25 @@
+/* ========================================
+   COURSES SECTION
+   ======================================== */
+.courses-section {
+    background: var(--surface);
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* ========================================
+   INSTRUCTORS SECTION
+   ======================================== */
+.instructors-section {
+    background: var(--white);
+}
+
+.instructors-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+}

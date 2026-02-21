@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إتقان | Itqan — Learn Without Limits</title>
+    <meta name="description" content="منصة إتقان التعليمية - تعلّم بلا حدود، وارتقِ بلا توقف | Itqan Premium E-Learning Platform">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- ========================================
+     PAGE 1: LANDING / HOME PAGE
+     ======================================== -->
+<div id="page-landing" class="page active">
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="container">
+            <div class="nav-logo" onclick="navigateTo('landing')" role="button" tabindex="0" aria-label="Itqan Home">
+                <div class="logo-icon"><span>إ</span></div>
+                <span data-ar="إتقان | Itqan" data-en="Itqan | إتقان">إتقان | Itqan</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#" class="active-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="#courses" data-ar="الدورات" data-en="Courses">الدورات</a>
+                <a href="#instructors" data-ar="المدربون" data-en="Instructors">المدربون</a>
+                <a href="#pricing" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+                <a href="#about" data-ar="عن إتقان" data-en="About">عن إتقان</a>
+            </div>
+            <div class="nav-actions">
+                <div class="lang-toggle" role="group" aria-label="Language Toggle">
+                    <button class="active-lang" id="btnAr" onclick="setLang('ar')" aria-label="العربية">AR</button>
+                    <button id="btnEn" onclick="setLang('en')" aria-label="English">EN</button>
+                </div>
+                <button class="nav-btn-outline" onclick="navigateTo('register')" data-ar="تسجيل" data-en="Register">تسجيل</button>
+                <button class="nav-btn-filled" onclick="navigateTo('register')" data-ar="ابدأ مجاناً" data-en="Start Free">ابدأ مجاناً</button>
+                <div class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu" role="button" tabindex="0">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#" data-ar="الرئيسية" data-en="Home" onclick="closeMobileNav()">الرئيسية</a>
+        <a href="#courses" data-ar="الدورات" data-en="Courses" onclick="closeMobileNav()">الدورات</a>
+        <a href="#instructors" data-ar="المدربون" data-en="Instructors" onclick="closeMobileNav()">المدربون</a>
+        <a href="#pricing" data-ar="الأسعار" data-en="Pricing" onclick="closeMobileNav()">الأسعار</a>
+        <a href="#about" data-ar="عن إتقان" data-en="About" onclick="closeMobileNav()">عن إتقان</a>
+        <div class="mobile-nav-btns">
+            <button class="btn btn-outline btn-sm" onclick="navigateTo('register');closeMobileNav()" data-ar="تسجيل" data-en="Register">تسجيل</button>
+            <button class="btn btn-primary btn-sm" onclick="navigateTo('register');closeMobileNav()" data-ar="ابدأ مجاناً" data-en="Start Free">ابدأ مجاناً</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-mesh"></div>
+        <div class="pattern-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span data-ar="المنصة التعليمية الأولى في العالم العربي" data-en="The #1 Arabic Learning Platform">المنصة التعليمية الأولى في العالم العربي</span>
+                </div>
+                <h1 class="hero-title">
+                    <span data-ar="تعلّم بلا حدود،" data-en="Learn Without Limits.">تعلّم بلا حدود،</span><br>
+                    <span class="text-gradient" data-ar="وارتقِ بلا توقف" data-en="Grow Without Stopping.">وارتقِ بلا توقف</span>
+                </h1>
+                <p class="hero-description" data-ar="منصة إتقان تقدم لك أفضل الدورات التدريبية باللغة العربية والإنجليزية مع نخبة من المدربين الخبراء. ابدأ رحلتك التعليمية اليوم واحصل على شهادات معتمدة." data-en="Itqan delivers the finest courses in Arabic and English with elite expert instructors. Start your learning journey today and earn accredited certificates.">منصة إتقان تقدم لك أفضل الدورات التدريبية باللغة العربية والإنجليزية مع نخبة من المدربين الخبراء. ابدأ رحلتك التعليمية اليوم واحصل على شهادات معتمدة.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg" onclick="navigateTo('register')" data-ar="ابدأ التعلّم مجاناً" data-en="Start Learning Free"><i class="fa-solid fa-rocket"></i> <span>ابدأ التعلّم مجاناً</span></button>
+                    <button class="btn btn-white btn-lg" data-ar="استكشف الدورات" data-en="Explore Courses"><i class="fa-solid fa-play"></i> <span>استكشف الدورات</span></button>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item"><i class="fa-solid fa-shield-check"></i><span data-ar="شهادات معتمدة" data-en="Accredited Certificates">شهادات معتمدة</span></div>
+                    <div class="trust-item"><i class="fa-solid fa-clock"></i><span data-ar="وصول مدى الحياة" data-en="Lifetime Access">وصول مدى الحياة</span></div>
+                    <div class="trust-item"><i class="fa-solid fa-money-bill-wave"></i><span data-ar="ضمان استرداد المال" data-en="Money-Back Guarantee">ضمان استرداد المال</span></div>
+                </div>
+            </div>
+            <div class="hero-illustration" aria-hidden="true">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=500&fit=crop" alt="Students learning together" loading="lazy">
+                </div>
+                <div class="float-card float-card-progress">
+                    <div class="fc-label" data-ar="تقدم الدورة" data-en="Course Progress">تقدم الدورة</div>
+                    <div class="fc-title" data-ar="أساسيات Python" data-en="Python Basics">أساسيات Python</div>
+                    <div class="fc-progress-bar"><div class="fc-progress-fill"></div></div>
+                </div>
+                <div class="float-card float-card-cert">
+                    <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <div class="cert-text">
+                        <div class="fc-title" data-ar="شهادة جديدة!" data-en="New Certificate!">شهادة جديدة!</div>
+                        <div class="fc-label" data-ar="✓ تم الحصول عليها" data-en="✓ Earned">✓ تم الحصول عليها</div>
+                    </div>
+                </div>
+                <div class="float-card float-card-live">
+                    <div class="live-dot"></div>
+                    <div>
+                        <div class="fc-title" data-ar="جلسة مباشرة" data-en="Live Session">جلسة مباشرة</div>
+                        <div class="fc-label" data-ar="248 مشاهد الآن" data-en="248 watching now">248 مشاهد الآن</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="container">
+                <div class="stat-item">
+                    <div class="stat-number"><span class="counter" data-target="50000">0</span>+</div>
+                    <div class="stat-label" data-ar="طالب ومتعلم" data-en="Students">طالب ومتعلم</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number"><span class="counter" data-target="1200">0</span>+</div>
+                    <div class="stat-label" data-ar="دورة تدريبية" data-en="Courses">دورة تدريبية</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number"><span class="counter" data-target="45">0</span>+</div>
+                    <div class="stat-label" data-ar="دولة حول العالم" data-en="Countries">دولة حول العالم</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number"><span class="counter" data-target="300">0</span>+</div>
+                    <div class="stat-label" data-ar="مدرب خبير" data-en="Expert Instructors">مدرب خبير</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section section" id="categories">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fa-solid fa-layer-group"></i> <span data-ar="التصنيفات" data-en="Categories">التصنيفات</span></div>
+                <h2 class="section-title" data-ar="استكشف مجالات التعلّم" data-en="Explore Learning Fields">استكشف مجالات التعلّم</h2>
+                <p class="section-subtitle" data-ar="اختر من بين مئات الدورات في مختلف المجالات وابدأ رحلتك نحو التميز" data-en="Choose from hundreds of courses across various fields and start your journey to excellence">اختر من بين مئات الدورات في مختلف المجالات وابدأ رحلتك نحو التميز</p>
+            </div>
+            <div class="categories-scroll reveal reveal-delay-2">
+                <div class="category-pill"><i class="fa-solid fa-code"></i> <span data-ar="البرمجة" data-en="Programming">البرمجة</span> <span class="category-count">340</span></div>
+                <div class="category-pill"><i class="fa-solid fa-pen-ruler"></i> <span data-ar="التصميم" data-en="Design">التصميم</span> <span class="category-count">215</span></div>
+                <div class="category-pill"><i class="fa-solid fa-briefcase"></i> <span data-ar="الأعمال" data-en="Business">الأعمال</span> <span class="category-count">180</span></div>
+                <div class="category-pill"><i class="fa-solid fa-language"></i> <span data-ar="اللغات" data-en="Languages">اللغات</span> <span class="category-count">156</span></div>
+                <div class="category-pill"><i class="fa-solid fa-brain"></i> <span data-ar="تطوير الذات" data-en="Personal Dev">تطوير الذات</span> <span class="category-count">120</span></div>
+                <div class="category-pill"><i class="fa-solid fa-chart-line"></i> <span data-ar="علم البيانات" data-en="Data Science">علم البيانات</span> <span class="category-count">98</span></div>
+                <div class="category-pill"><i class="fa-solid fa-bullhorn"></i> <span data-ar="التسويق" data-en="Marketing">التسويق</span> <span class="category-count">87</span></div>
+                <div class="category-pill"><i class="fa-solid fa-mosque"></i> <span data-ar="الدراسات الإسلامية" data-en="Islamic Studies">الدراسات الإسلامية</span> <span class="category-count">64</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Courses Section -->
+    <section class="courses-section section" id="courses">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fa-solid fa-fire"></i> <span data-ar="الأكثر طلباً" data-en="Trending">الأكثر طلباً</span></div>
+                <h2 class="section-title" data-ar="دورات رائجة ومطلوبة" data-en="Trending & In-Demand Courses">دورات رائجة ومطلوبة</h2>
+                <p class="section-subtitle" data-ar="دورات مختارة بعناية من أكثر المجالات طلباً في سوق العمل" data-en="Carefully curated courses from the most in-demand fields in the job market">دورات مختارة بعناية من أكثر المجالات طلباً في سوق العمل</p>
+            </div>
+            <div class="courses-grid" id="coursesGrid"></div>
+        </div>
+    </section>
+
+    <!-- Top Instructors Section -->
+    <section class="instructors-section section" id="instructors">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fa-solid fa-chalkboard-user"></i> <span data-ar="المدربون" data-en="Instructors">المدربون</span></div>
+                <h2 class="section-title" data-ar="نخبة من المدربين الخبراء" data-en="Elite Expert Instructors">نخبة من المدربين الخبراء</h2>
+                <p class="section-subtitle" data-ar="تعلّم من أفضل المتخصصين والخبراء في مجالاتهم" data-en="Learn from the finest specialists and experts in their fields">تعلّم من أفضل المتخصصين والخبراء في مجالاتهم</p>
+            </div>
+            <div class="instructors-grid" id="instructorsGrid"></div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-section section" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fa-solid fa-route"></i> <span data-ar="كيف يعمل" data-en="How It Works">كيف يعمل</span></div>
+                <h2 class="section-title" data-ar="ابدأ في 3 خطوات بسيطة" data-en="Start in 3 Simple Steps">ابدأ في 3 خطوات بسيطة</h2>
+            </div>
+            <div class="how-grid">
+                <div class="how-step reveal reveal-delay-1">
+                    <div class="how-icon"><i class="fa-solid fa-user-plus"></i><span class="step-num">1</span></div>
+                    <h3 class="how-title" data-ar="أنشئ حسابك" data-en="Create Your Account">أنشئ حسابك</h3>
+                    <p class="how-desc" data-ar="سجّل مجاناً في أقل من دقيقة وابدأ رحلتك التعليمية" data-en="Register for free in less than a minute and start your learning journey">سجّل مجاناً في أقل من دقيقة وابدأ رحلتك التعليمية</p>
+                </div>
+                <div class="how-step reveal reveal-delay-2">
+                    <div class="how-icon"><i class="fa-solid fa-book-open"></i><span class="step-num">2</span></div>
+                    <h3 class="how-title" data-ar="اختر دورتك" data-en="Choose Your Course">اختر دورتك</h3>
+                    <p class="how-desc" data-ar="تصفح مئات الدورات المتميزة واختر ما يناسب أهدافك" data-en="Browse hundreds of premium courses and choose what fits your goals">تصفح مئات الدورات المتميزة واختر ما يناسب أهدافك</p>
+                </div>
+                <div class="how-step reveal reveal-delay-3">
+                    <div class="how-icon"><i class="fa-solid fa-award"></i><span class="step-num">3</span></div>
+                    <h3 class="how-title" data-ar="تعلّم واحصل على شهادتك" data-en="Learn & Get Certified">تعلّم واحصل على شهادتك</h3>
+                    <p class="how-desc" data-ar="أكمل الدورة بالسرعة التي تناسبك واحصل على شهادة معتمدة" data-en="Complete the course at your pace and earn an accredited certificate">أكمل الدورة بالسرعة التي تناسبك واحصل على شهادة معتمدة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section" id="testimonials">
+        <div class="pattern-overlay"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fa-solid fa-quote-right"></i> <span data-ar="آراء المتعلمين" data-en="Testimonials">آراء المتعلمين</span></div>
+                <h2 class="section-title" data-ar="ماذا يقول طلابنا؟" data-en="What Our Students Say?">ماذا يقول طلابنا؟</h2>
+                <p class="section-subtitle" data-ar="قصص نجاح حقيقية من متعلمين حول العالم العربي" data-en="Real success stories from learners across the Arab world">قصص نجاح حقيقية من متعلمين حول العالم العربي</p>
+            </div>
+            <div class="testimonials-slider reveal">
+                <div class="testimonials-track" id="testimonialsTrack"></div>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section section" id="pricing">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fa-solid fa-tags"></i> <span data-ar="الأسعار" data-en="Pricing">الأسعار</span></div>
+                <h2 class="section-title" data-ar="خطط تناسب الجميع" data-en="Plans for Everyone">خطط تناسب الجميع</h2>
+                <p class="section-subtitle" data-ar="اختر الخطة المناسبة لك وابدأ التعلّم اليوم" data-en="Choose the plan that fits you and start learning today">اختر الخطة المناسبة لك وابدأ التعلّم اليوم</p>
+            </div>
+            <div class="pricing-toggle reveal">
+                <span class="active-plan" data-ar="شهري" data-en="Monthly" id="monthlyLabel">شهري</span>
+                <div class="toggle-switch" id="pricingToggle" onclick="togglePricing()" role="switch" aria-label="Toggle annual pricing" tabindex="0"></div>
+                <span data-ar="سنوي" data-en="Annual" id="annualLabel">سنوي</span>
+                <span class="save-badge" data-ar="وفّر 30%" data-en="Save 30%">وفّر 30%</span>
+            </div>
+            <div class="pricing-grid reveal">
+                <div class="pricing-card">
+                    <div class="pricing-plan-name" data-ar="مجاني" data-en="Free">مجاني</div>
+                    <div class="pricing-amount">0 <span class="currency" data-ar="ج.م" data-en="EGP">ج.م</span></div>
+                    <div class="pricing-period" data-ar="مجاناً للأبد" data-en="Free forever">مجاناً للأبد</div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="الوصول إلى 50+ دورة مجانية" data-en="Access to 50+ free courses">الوصول إلى 50+ دورة مجانية</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="شهادات إتمام أساسية" data-en="Basic completion certificates">شهادات إتمام أساسية</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="منتدى المجتمع" data-en="Community forum access">منتدى المجتمع</span></li>
+                        <li><i class="fa-solid fa-xmark"></i> <span data-ar="الدورات المتقدمة" data-en="Advanced courses" style="color:var(--text-lighter)">الدورات المتقدمة</span></li>
+                        <li><i class="fa-solid fa-xmark"></i> <span data-ar="الجلسات المباشرة" data-en="Live sessions" style="color:var(--text-lighter)">الجلسات المباشرة</span></li>
+                    </ul>
+                    <button class="btn btn-outline" style="width:100%" data-ar="ابدأ مجاناً" data-en="Start Free" onclick="navigateTo('register')">ابدأ مجاناً</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge" data-ar="الأكثر شعبية" data-en="Most Popular">الأكثر شعبية</div>
+                    <div class="pricing-plan-name" data-ar="احترافي" data-en="Pro">احترافي</div>
+                    <div class="pricing-amount"><span class="price-value">149</span> <span class="currency" data-ar="ج.م" data-en="EGP">ج.م</span></div>
+                    <div class="pricing-period" data-ar="/ شهرياً" data-en="/ month">/ شهرياً</div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="جميع الدورات (1200+)" data-en="All courses (1200+)">جميع الدورات (1200+)</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="شهادات معتمدة" data-en="Accredited certificates">شهادات معتمدة</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="جلسات مباشرة أسبوعية" data-en="Weekly live sessions">جلسات مباشرة أسبوعية</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="دعم فني على مدار الساعة" data-en="24/7 support">دعم فني على مدار الساعة</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="تحميل الدروس للمشاهدة دون اتصال" data-en="Download for offline viewing">تحميل الدروس للمشاهدة دون اتصال</span></li>
+                    </ul>
+                    <button class="btn btn-primary" style="width:100%" data-ar="اشترك الآن" data-en="Subscribe Now" onclick="navigateTo('register')">اشترك الآن</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-plan-name" data-ar="المؤسسات" data-en="Enterprise">المؤسسات</div>
+                    <div class="pricing-amount" data-ar="مخصص" data-en="Custom" style="font-size:2rem">مخصص</div>
+                    <div class="pricing-period" data-ar="تواصل معنا للتفاصيل" data-en="Contact us for details">تواصل معنا للتفاصيل</div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="كل مميزات الاحترافي" data-en="Everything in Pro">كل مميزات الاحترافي</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="لوحة تحكم للإدارة" data-en="Admin dashboard">لوحة تحكم للإدارة</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="تقارير تقدم الموظفين" data-en="Employee progress reports">تقارير تقدم الموظفين</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="دورات مخصصة لفريقك" data-en="Custom courses for your team">دورات مخصصة لفريقك</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-ar="مدير حساب مخصص" data-en="Dedicated account manager">مدير حساب مخصص</span></li>
+                    </ul>
+                    <button class="btn btn-outline" style="width:100%" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="pattern-overlay"></div>
+        <div class="container">
+            <h2 class="cta-title reveal" data-ar="ابدأ رحلتك التعليمية اليوم" data-en="Start Your Learning Journey Today">ابدأ رحلتك التعليمية اليوم</h2>
+            <p class="cta-subtitle reveal reveal-delay-1" data-ar="انضم إلى أكثر من 50,000 متعلم يثقون في إتقان لتطوير مهاراتهم" data-en="Join over 50,000 learners who trust Itqan to develop their skills">انضم إلى أكثر من 50,000 متعلم يثقون في إتقان لتطوير مهاراتهم</p>
+            <form class="cta-form reveal reveal-delay-2" onsubmit="event.preventDefault()">
+                <input type="email" placeholder="" data-ar-placeholder="أدخل بريدك الإلكتروني" data-en-placeholder="Enter your email address" aria-label="Email">
+                <button class="btn btn-primary" type="submit" data-ar="انضم مجاناً" data-en="Join Free">انضم مجاناً</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <div class="logo-icon"><span>إ</span></div>
+                        <span>إتقان | Itqan</span>
+                    </div>
+                    <p data-ar="منصة إتقان هي وجهتك الأولى للتعلم الرقمي في العالم العربي. نقدم دورات احترافية بأعلى المعايير العالمية." data-en="Itqan is your premier destination for digital learning in the Arab world. We offer professional courses at the highest global standards.">منصة إتقان هي وجهتك الأولى للتعلم الرقمي في العالم العربي. نقدم دورات احترافية بأعلى المعايير العالمية.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+                    <a href="#" data-ar="عن إتقان" data-en="About Itqan">عن إتقان</a>
+                    <a href="#" data-ar="المدربون" data-en="Instructors">المدربون</a>
+                    <a href="#" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+                    <a href="#" data-ar="المدونة" data-en="Blog">المدونة</a>
+                    <a href="#" data-ar="وظائف" data-en="Careers">وظائف</a>
+                </div>
+                <div class="footer-col">
+                    <h4 data-ar="الدورات" data-en="Courses">الدورات</h4>
+                    <a href="#" data-ar="البرمجة" data-en="Programming">البرمجة</a>
+                    <a href="#" data-ar="التصميم" data-en="Design">التصميم</a>
+                    <a href="#" data-ar="الأعمال" data-en="Business">الأعمال</a>
+                    <a href="#" data-ar="التسويق" data-en="Marketing">التسويق</a>
+                    <a href="#" data-ar="اللغات" data-en="Languages">اللغات</a>
+                </div>
+                <div class="footer-col">
+                    <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+                    <a href="mailto:info@itqan.com"><i class="fa-solid fa-envelope"></i> info@itqan.com</a>
+                    <a href="tel:+20123456789"><i class="fa-solid fa-phone"></i> +20 123 456 789</a>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i> <span data-ar="القاهرة، مصر" data-en="Cairo, Egypt">القاهرة، مصر</span></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span data-ar="© 2026 إتقان. جميع الحقوق محفوظة." data-en="© 2026 Itqan. All rights reserved.">© 2026 إتقان. جميع الحقوق محفوظة.</span>
+                <div class="footer-bottom-links">
+                    <a href="#" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a>
+                    <a href="#" data-ar="شروط الاستخدام" data-en="Terms of Use">شروط الاستخدام</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-gold-bar"></div>
+    </footer>
+</div>
+
+<!-- ========================================
+     PAGE 2: REGISTER SCREEN
+     ======================================== -->
+<div id="page-register" class="page">
+    <div class="auth-page">
+        <div class="auth-side-panel">
+            <div class="pattern-overlay-dense"></div>
+            <div class="auth-side-content">
+                <div class="nav-logo" onclick="navigateTo('landing')" role="button" tabindex="0">
+                    <div class="logo-icon"><span>إ</span></div>
+                    <span>إتقان | Itqan</span>
+                </div>
+                <h2 class="auth-side-tagline" data-ar="انضم إلى مجتمع يضم أكثر من 50,000 متعلم ناجح" data-en="Join a community of over 50,000 successful learners">انضم إلى مجتمع يضم أكثر من 50,000 متعلم ناجح</h2>
+                <img class="auth-side-image" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&h=300&fit=crop" alt="Students learning" loading="lazy">
+                <div class="auth-trust-points">
+                    <div class="auth-trust-item">
+                        <div class="auth-trust-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <div class="auth-trust-text">
+                            <h4 data-ar="شهادات معتمدة" data-en="Accredited Certificates">شهادات معتمدة</h4>
+                            <p data-ar="احصل على شهادات معترف بها في سوق العمل" data-en="Earn certificates recognized in the job market">احصل على شهادات معترف بها في سوق العمل</p>
+                        </div>
+                    </div>
+                    <div class="auth-trust-item">
+                        <div class="auth-trust-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+                        <div class="auth-trust-text">
+                            <h4 data-ar="مدربون خبراء" data-en="Expert Instructors">مدربون خبراء</h4>
+                            <p data-ar="تعلّم من نخبة المتخصصين في مجالاتهم" data-en="Learn from elite specialists in their fields">تعلّم من نخبة المتخصصين في مجالاتهم</p>
+                        </div>
+                    </div>
+                    <div class="auth-trust-item">
+                        <div class="auth-trust-icon"><i class="fa-solid fa-infinity"></i></div>
+                        <div class="auth-trust-text">
+                            <h4 data-ar="وصول مدى الحياة" data-en="Lifetime Access">وصول مدى الحياة</h4>
+                            <p data-ar="ادرس في أي وقت وبالسرعة التي تناسبك" data-en="Study anytime at your own pace">ادرس في أي وقت وبالسرعة التي تناسبك</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="auth-form-panel">
+            <div class="auth-form-wrapper">
+                <div class="auth-form-header">
+                    <h2 data-ar="إنشاء حساب جديد" data-en="Create New Account">إنشاء حساب جديد</h2>
+                    <p data-ar="ابدأ رحلتك التعليمية في دقائق" data-en="Start your learning journey in minutes">ابدأ رحلتك التعليمية في دقائق</p>
+                </div>
+                <form id="registerForm" onsubmit="handleRegister(event)" novalidate>
+                    <div class="form-group">
+                        <label class="form-label" data-ar="الاسم الكامل" data-en="Full Name">الاسم الكامل</label>
+                        <div class="form-input-wrapper">
+                            <i class="fa-solid fa-user form-input-icon"></i>
+                            <input type="text" class="form-input" id="regName" required data-ar-placeholder="أدخل اسمك الكامل" data-en-placeholder="Enter your full name" autocomplete="name">
+                        </div>
+                        <div class="form-error" id="regNameError"><i class="fa-solid fa-circle-exclamation"></i> <span data-ar="الرجاء إدخال اسمك الكامل" data-en="Please enter your full name">الرجاء إدخال اسمك الكامل</span></div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                        <div class="form-input-wrapper">
+                            <i class="fa-solid fa-envelope form-input-icon"></i>
+                            <input type="email" class="form-input" id="regEmail" required data-ar-placeholder="example@email.com" data-en-placeholder="example@email.com" autocomplete="email">
+                        </div>
+                        <div class="form-error" id="regEmailError"><i class="fa-solid fa-circle-exclamation"></i> <span data-ar="الرجاء إدخال بريد إلكتروني صحيح" data-en="Please enter a valid email address">الرجاء إدخال بريد إلكتروني صحيح</span></div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-ar="كلمة المرور" data-en="Password">كلمة المرور</label>
+                        <div class="form-input-wrapper">
+                            <i class="fa-solid fa-lock form-input-icon"></i>
+                            <input type="password" class="form-input" id="regPassword" required data-ar-placeholder="أنشئ كلمة مرور قوية" data-en-placeholder="Create a strong password" autocomplete="new-password">
+                            <button type="button" class="password-toggle" onclick="togglePassword('regPassword', this)" aria-label="Toggle password visibility"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                        <div class="form-error" id="regPasswordError"><i class="fa-solid fa-circle-exclamation"></i> <span data-ar="كلمة المرور يجب أن تكون 8 أحرف على الأقل" data-en="Password must be at least 8 characters">كلمة المرور يجب أن تكون 8 أحرف على الأقل</span></div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-ar="تأكيد كلمة المرور" data-en="Confirm Password">تأكيد كلمة المرور</label>
+                        <div class="form-input-wrapper">
+                            <i class="fa-solid fa-lock form-input-icon"></i>
+                            <input type="password" class="form-input" id="regConfirmPassword" required data-ar-placeholder="أعد إدخال كلمة المرور" data-en-placeholder="Re-enter your password" autocomplete="new-password">
+                            <button type="button" class="password-toggle" onclick="togglePassword('regConfirmPassword', this)" aria-label="Toggle password visibility"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                        <div class="form-error" id="regConfirmError"><i class="fa-solid fa-circle-exclamation"></i> <span data-ar="كلمتا المرور غير متطابقتين" data-en="Passwords do not match">كلمتا المرور غير متطابقتين</span></div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-ar="الدولة" data-en="Country">الدولة</label>
+                        <div class="form-input-wrapper">
+                            <i class="fa-solid fa-globe form-input-icon"></i>
+                            <select class="form-select" id="regCountry" required>
+                                <option value="" disabled selected data-ar="اختر دولتك" data-en="Select your country">اختر دولتك</option>
+                                <option value="EG" data-ar="مصر" data-en="Egypt">مصر</option>
+                                <option value="SA" data-ar="السعودية" data-en="Saudi Arabia">السعودية</option>
+                                <option value="AE" data-ar="الإمارات" data-en="UAE">الإمارات</option>
+                                <option value="KW" data-ar="الكويت" data-en="Kuwait">الكويت</option>
+                                <option value="QA" data-ar="قطر" data-en="Qatar">قطر</option>
+                                <option value="BH" data-ar="البحرين" data-en="Bahrain">البحرين</option>
+                                <option value="OM" data-ar="عُمان" data-en="Oman">عُمان</option>
+                                <option value="JO" data-ar="الأردن" data-en="Jordan">الأردن</option>
+                                <option value="LB" data-ar="لبنان" data-en="Lebanon">لبنان</option>
+                                <option value="IQ" data-ar="العراق" data-en="Iraq">العراق</option>
+                                <option value="MA" data-ar="المغرب" data-en="Morocco">المغرب</option>
+                                <option value="TN" data-ar="تونس" data-en="Tunisia">تونس</option>
+                                <option value="DZ" data-ar="الجزائر" data-en="Algeria">الجزائر</option>
+                                <option value="SD" data-ar="السودان" data-en="Sudan">السودان</option>
+                                <option value="LY" data-ar="ليبيا" data-en="Libya">ليبيا</option>
+                                <option value="PS" data-ar="فلسطين" data-en="Palestine">فلسطين</option>
+                                <option value="SY" data-ar="سوريا" data-en="Syria">سوريا</option>
+                                <option value="YE" data-ar="اليمن" data-en="Yemen">اليمن</option>
+                                <option value="OTHER" data-ar="دولة أخرى" data-en="Other">دولة أخرى</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-checkbox-group">
+                        <input type="checkbox" class="form-checkbox" id="regTerms" required>
+                        <label class="form-checkbox-label" for="regTerms">
+                            <span data-ar="أوافق على" data-en="I agree to the">أوافق على</span> <a href="#" data-ar="شروط الاستخدام" data-en="Terms of Use">شروط الاستخدام</a> <span data-ar="و" data-en="and">و</span> <a href="#" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a>
+                        </label>
+                    </div>
+                    <button type="submit" class="auth-submit-btn" data-ar="إنشاء حساب مجاناً" data-en="Create Free Account">إنشاء حساب مجاناً</button>
+                </form>
+                <div class="auth-divider"><span data-ar="أو سجّل بـ" data-en="Or sign up with">أو سجّل بـ</span></div>
+                <button class="google-btn" onclick="handleGoogleAuth()" type="button">
+                    <svg viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                    <span data-ar="التسجيل بحساب Google" data-en="Sign up with Google">التسجيل بحساب Google</span>
+                </button>
+                <div class="auth-switch">
+                    <span data-ar="لديك حساب بالفعل؟" data-en="Already have an account?">لديك حساب بالفعل؟</span>
+                    <a onclick="navigateTo('login')" data-ar="تسجيل الدخول" data-en="Login">تسجيل الدخول</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========================================
+     PAGE 3: LOGIN SCREEN
+     ======================================== -->
+<div id="page-login" class="page">
+    <div class="auth-page">
+        <div class="auth-side-panel">
+            <div class="pattern-overlay-dense"></div>
+            <div class="auth-side-content">
+                <div class="nav-logo" onclick="navigateTo('landing')" role="button" tabindex="0">
+                    <div class="logo-icon"><span>إ</span></div>
+                    <span>إتقان | Itqan</span>
+                </div>
+                <h2 class="auth-side-tagline" data-ar="مرحباً بعودتك! استمر في رحلتك التعليمية" data-en="Welcome back! Continue your learning journey">مرحباً بعودتك! استمر في رحلتك التعليمية</h2>
+                <img class="auth-side-image" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&h=300&fit=crop" alt="Team collaboration" loading="lazy">
+                <div class="auth-trust-points">
+                    <div class="auth-trust-item">
+                        <div class="auth-trust-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                        <div class="auth-trust-text">
+                            <h4 data-ar="تتبع تقدمك" data-en="Track Your Progress">تتبع تقدمك</h4>
+                            <p data-ar="شاهد تطورك المستمر في لوحة التحكم" data-en="Watch your continuous growth in the dashboard">شاهد تطورك المستمر في لوحة التحكم</p>
+                        </div>
+                    </div>
+                    <div class="auth-trust-item">
+                        <div class="auth-trust-icon"><i class="fa-solid fa-bell"></i></div>
+                        <div class="auth-trust-text">
+                            <h4 data-ar="لا تفوت جديدنا" data-en="Stay Updated">لا تفوت جديدنا</h4>
+                            <p data-ar="تابع أحدث الدورات والعروض الحصرية" data-en="Follow the latest courses and exclusive offers">تابع أحدث الدورات والعروض الحصرية</p>
+                        </div>
+                    </div>
+                    <div class="auth-trust-item">
+                        <div class="auth-trust-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="auth-trust-text">
+                            <h4 data-ar="مجتمع المتعلمين" data-en="Learner Community">مجتمع المتعلمين</h4>
+                            <p data-ar="تواصل مع زملائك وشارك خبراتك" data-en="Connect with peers and share experiences">تواصل مع زملائك وشارك خبراتك</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="auth-form-panel">
+            <div class="auth-form-wrapper">
+                <div class="auth-form-header">
+                    <h2 data-ar="تسجيل الدخول" data-en="Welcome Back">تسجيل الدخول</h2>
+                    <p data-ar="أدخل بياناتك للوصول إلى حسابك" data-en="Enter your credentials to access your account">أدخل بياناتك للوصول إلى حسابك</p>
+                </div>
+                <form id="loginForm" onsubmit="handleLogin(event)" novalidate>
+                    <div class="form-group">
+                        <label class="form-label" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                        <div class="form-input-wrapper">
+                            <i class="fa-solid fa-envelope form-input-icon"></i>
+                            <input type="email" class="form-input" id="loginEmail" required data-ar-placeholder="أدخل بريدك الإلكتروني" data-en-placeholder="Enter your email address" autocomplete="email" value="student@itqan.com">
+                        </div>
+                        <div class="form-error" id="loginEmailError"><i class="fa-solid fa-circle-exclamation"></i> <span data-ar="الرجاء إدخال بريد إلكتروني صحيح" data-en="Please enter a valid email address">الرجاء إدخال بريد إلكتروني صحيح</span></div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-ar="كلمة المرور" data-en="Password">كلمة المرور</label>
+                        <div class="form-input-wrapper">
+                            <i class="fa-solid fa-lock form-input-icon"></i>
+                            <input type="password" class="form-input" id="loginPassword" required data-ar-placeholder="أدخل كلمة المرور" data-en-placeholder="Enter your password" autocomplete="current-password" value="Test1234">
+                            <button type="button" class="password-toggle" onclick="togglePassword('loginPassword', this)" aria-label="Toggle password visibility"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                        <div class="form-error" id="loginPasswordError"><i class="fa-solid fa-circle-exclamation"></i> <span data-ar="كلمة المرور غير صحيحة" data-en="Incorrect password">كلمة المرور غير صحيحة</span></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-checkbox-group">
+                            <input type="checkbox" class="form-checkbox" id="rememberMe" checked>
+                            <label class="form-checkbox-label" for="rememberMe" data-ar="تذكرني" data-en="Remember me">تذكرني</label>
+                        </div>
+                        <a class="forgot-link" data-ar="نسيت كلمة المرور؟" data-en="Forgot password?">نسيت كلمة المرور؟</a>
+                    </div>
+                    <button type="submit" class="auth-submit-btn" data-ar="تسجيل الدخول" data-en="Login">تسجيل الدخول</button>
+                </form>
+                <div class="auth-divider"><span data-ar="أو ادخل بـ" data-en="Or login with">أو ادخل بـ</span></div>
+                <button class="google-btn" onclick="handleGoogleAuth()" type="button">
+                    <svg viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                    <span data-ar="الدخول بحساب Google" data-en="Login with Google">الدخول بحساب Google</span>
+                </button>
+                <div class="auth-switch">
+                    <span data-ar="ليس لديك حساب؟" data-en="New here?">ليس لديك حساب؟</span>
+                    <a onclick="navigateTo('register')" data-ar="إنشاء حساب مجاني" data-en="Create free account">إنشاء حساب مجاني</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========================================
+     PAGE 4: COURSE DETAIL
+     ======================================== -->
+<div id="page-course-detail" class="page">
+    <nav class="inner-navbar">
+        <div class="container">
+            <div class="inner-nav-left">
+                <button class="inner-back-btn" onclick="navigateTo('landing')"><i class="fa-solid fa-arrow-right"></i> <span data-ar="العودة للرئيسية" data-en="Back to Home">العودة للرئيسية</span></button>
+            </div>
+            <div class="nav-logo" onclick="navigateTo('landing')" role="button" tabindex="0">
+                <div class="logo-icon"><span>إ</span></div>
+                <span data-ar="إتقان" data-en="Itqan">إتقان</span>
+            </div>
+            <div class="inner-nav-right">
+                <div class="lang-toggle">
+                    <button class="active-lang" onclick="setLang('ar')">AR</button>
+                    <button onclick="setLang('en')">EN</button>
+                </div>
+                <button class="nav-btn-filled" onclick="navigateTo('register')" data-ar="سجّل مجاناً" data-en="Sign Up Free">سجّل مجاناً</button>
+            </div>
+        </div>
+    </nav>
+    <div id="cdContent"></div>
+</div>
+
+<!-- ========================================
+     PAGE 5: INSTRUCTOR PROFILE
+     ======================================== -->
+<div id="page-instructor" class="page">
+    <nav class="inner-navbar">
+        <div class="container">
+            <div class="inner-nav-left">
+                <button class="inner-back-btn" onclick="navigateTo('landing')"><i class="fa-solid fa-arrow-right"></i> <span data-ar="العودة للرئيسية" data-en="Back to Home">العودة للرئيسية</span></button>
+            </div>
+            <div class="nav-logo" onclick="navigateTo('landing')" role="button" tabindex="0">
+                <div class="logo-icon"><span>إ</span></div>
+                <span data-ar="إتقان" data-en="Itqan">إتقان</span>
+            </div>
+            <div class="inner-nav-right">
+                <div class="lang-toggle">
+                    <button class="active-lang" onclick="setLang('ar')">AR</button>
+                    <button onclick="setLang('en')">EN</button>
+                </div>
+                <button class="nav-btn-filled" onclick="navigateTo('register')" data-ar="سجّل مجاناً" data-en="Sign Up Free">سجّل مجاناً</button>
+            </div>
+        </div>
+    </nav>
+    <div id="instContent"></div>
+</div>
+
+<!-- ========================================
+     PAGE 6: STUDENT DASHBOARD
+     ======================================== -->
+<div id="page-dashboard" class="page page-dashboard">
+    <div class="dash-navbar">
+        <div class="dash-nav-content">
+            <div class="dash-nav-left">
+                <button class="sidebar-toggle-btn" onclick="toggleSidebar()" aria-label="Toggle Sidebar"><i class="fa-solid fa-bars"></i></button>
+                <div class="nav-logo" onclick="navigateTo('landing')" role="button" tabindex="0">
+                    <div class="logo-icon"><span>إ</span></div>
+                    <span data-ar="إتقان" data-en="Itqan">إتقان</span>
+                </div>
+                <div class="dash-search">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" data-ar-placeholder="ابحث عن دورات، مدربين..." data-en-placeholder="Search courses, instructors..." aria-label="Search">
+                </div>
+            </div>
+            <div class="dash-nav-right">
+                <div class="lang-toggle" style="background:var(--surface)">
+                    <button class="active-lang" id="dashBtnAr" onclick="setLang('ar')" aria-label="العربية">AR</button>
+                    <button id="dashBtnEn" onclick="setLang('en')" aria-label="English">EN</button>
+                </div>
+                <div class="dash-notification" role="button" tabindex="0" aria-label="Notifications">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="dash-user">
+                    <div class="dash-user-avatar">أح</div>
+                    <span class="dash-user-name" data-ar="Ahmed" data-en="Ahmed">Ahmed</span>
+                    <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;color:var(--text-light)"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+    <aside class="dash-sidebar" id="dashSidebar" role="navigation" aria-label="Dashboard Navigation">
+        <div class="sidebar-menu">
+            <div class="sidebar-item active"><i class="fa-solid fa-house"></i> <span data-ar="لوحة التحكم" data-en="Dashboard">لوحة التحكم</span></div>
+            <div class="sidebar-item"><i class="fa-solid fa-book"></i> <span data-ar="دوراتي" data-en="My Courses">دوراتي</span></div>
+            <div class="sidebar-item"><i class="fa-solid fa-compass"></i> <span data-ar="استكشف الدورات" data-en="Explore Courses">استكشف الدورات</span></div>
+            <div class="sidebar-item"><i class="fa-solid fa-certificate"></i> <span data-ar="شهاداتي" data-en="My Certificates">شهاداتي</span></div>
+            <div class="sidebar-item"><i class="fa-solid fa-message"></i> <span data-ar="الرسائل" data-en="Messages">الرسائل</span></div>
+            <div class="sidebar-item"><i class="fa-solid fa-gear"></i> <span data-ar="الإعدادات" data-en="Settings">الإعدادات</span></div>
+            <div class="sidebar-divider"></div>
+            <div class="sidebar-item logout-item" onclick="handleLogout()"><i class="fa-solid fa-right-from-bracket"></i> <span data-ar="تسجيل الخروج" data-en="Logout">تسجيل الخروج</span></div>
+        </div>
+    </aside>
+    <main class="dash-main">
+        <div class="welcome-banner">
+            <div class="pattern-overlay"></div>
+            <div class="welcome-text">
+                <h2 data-ar="مرحباً يا Ahmed! 👋 استمر في رحلتك التعليمية" data-en="Welcome, Ahmed! 👋 Continue your learning journey">مرحباً يا Ahmed! 👋 استمر في رحلتك التعليمية</h2>
+                <p data-ar="لقد أكملت 25% من أهدافك هذا الأسبوع. استمر في التعلم!" data-en="You've completed 25% of your goals this week. Keep learning!">لقد أكملت 25% من أهدافك هذا الأسبوع. استمر في التعلم!</p>
+            </div>
+        </div>
+        <div class="dash-stats-grid">
+            <div class="dash-stat-card">
+                <div class="dash-stat-icon" style="background:rgba(59,130,246,0.08);color:var(--secondary)"><i class="fa-solid fa-book"></i></div>
+                <div class="dash-stat-info"><h3>4</h3><p data-ar="دورات مسجلة" data-en="Enrolled Courses">دورات مسجلة</p></div>
+            </div>
+            <div class="dash-stat-card">
+                <div class="dash-stat-icon" style="background:rgba(46,204,113,0.1);color:var(--success)"><i class="fa-solid fa-circle-check"></i></div>
+                <div class="dash-stat-info"><h3>1</h3><p data-ar="مكتملة" data-en="Completed">مكتملة</p></div>
+            </div>
+            <div class="dash-stat-card">
+                <div class="dash-stat-icon" style="background:rgba(30,58,95,0.1);color:var(--secondary)"><i class="fa-solid fa-certificate"></i></div>
+                <div class="dash-stat-info"><h3>1</h3><p data-ar="شهادات" data-en="Certificates">شهادات</p></div>
+            </div>
+            <div class="dash-stat-card">
+                <div class="dash-stat-icon" style="background:rgba(243,156,18,0.1);color:var(--warning)"><i class="fa-solid fa-clock"></i></div>
+                <div class="dash-stat-info"><h3>47</h3><p data-ar="ساعة تعلم" data-en="Hours Learned">ساعة تعلم</p></div>
+            </div>
+        </div>
+        <div class="dash-section">
+            <div class="dash-section-header">
+                <h3 data-ar="أكمل التعلّم" data-en="Continue Learning">أكمل التعلّم</h3>
+                <a href="#" data-ar="عرض الكل" data-en="View All">عرض الكل</a>
+            </div>
+            <div class="continue-grid">
+                <div class="continue-card">
+                    <div class="continue-thumb"><img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=120&h=80&fit=crop" alt="Python" loading="lazy"></div>
+                    <div class="continue-info">
+                        <h4 data-ar="أساسيات البرمجة بـ Python" data-en="Python Programming Fundamentals">أساسيات البرمجة بـ Python</h4>
+                        <span class="instructor-sm" data-ar="د. أحمد كمال" data-en="Dr. Ahmed Kamal">د. أحمد كمال</span>
+                        <div class="progress-bar-wrapper">
+                            <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+                            <span class="progress-text">65%</span>
+                        </div>
+                        <button class="resume-btn" data-ar="استمر" data-en="Resume">استمر</button>
+                    </div>
+                </div>
+                <div class="continue-card">
+                    <div class="continue-thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=120&h=80&fit=crop" alt="Data Analysis" loading="lazy"></div>
+                    <div class="continue-info">
+                        <h4 data-ar="تحليل البيانات بـ Excel و Power BI" data-en="Data Analysis with Excel & Power BI">تحليل البيانات بـ Excel و Power BI</h4>
+                        <span class="instructor-sm" data-ar="م. ليلى حسن" data-en="Eng. Layla Hassan">م. ليلى حسن</span>
+                        <div class="progress-bar-wrapper">
+                            <div class="progress-bar"><div class="progress-fill" style="width:30%"></div></div>
+                            <span class="progress-text">30%</span>
+                        </div>
+                        <button class="resume-btn" data-ar="استمر" data-en="Resume">استمر</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dash-section">
+            <div class="dash-section-header"><h3 data-ar="شهاداتي" data-en="My Certificates">شهاداتي</h3></div>
+            <div class="cert-card">
+                <div class="cert-icon-lg"><i class="fa-solid fa-award"></i></div>
+                <div class="cert-details">
+                    <h4 data-ar="اللغة الإنجليزية للمحترفين" data-en="Business English">اللغة الإنجليزية للمحترفين</h4>
+                    <p data-ar="تم الحصول عليها: يناير 2026 — أ. نور إبراهيم" data-en="Earned: January 2026 — Ms. Nour Ibrahim">تم الحصول عليها: يناير 2026 — أ. نور إبراهيم</p>
+                </div>
+                <button class="cert-download"><i class="fa-solid fa-download"></i> <span data-ar="تحميل" data-en="Download">تحميل</span></button>
+            </div>
+        </div>
+        <div class="dash-section">
+            <div class="dash-section-header">
+                <h3 data-ar="موصى بها لك" data-en="Recommended For You">موصى بها لك</h3>
+                <a href="#" data-ar="عرض الكل" data-en="View All">عرض الكل</a>
+            </div>
+            <div class="recommend-grid" id="recommendGrid"></div>
+        </div>
+    </main>
+</div>
+
+<!-- ========================================
+     JAVASCRIPT — Loaded in dependency order
+     ======================================== -->
+<script src="js/data.js"></script>
+<script src="js/core/state.js"></script>
+<script src="js/utils/helpers.js"></script>
+<script src="js/utils/validation.js"></script>
+<script src="js/utils/animations.js"></script>
+<script src="js/components/counters.js"></script>
+<script src="js/components/renderer.js"></script>
+<script src="js/components/slider.js"></script>
+<script src="js/components/navbar.js"></script>
+<script src="js/core/language.js"></script>
+<script src="js/core/router.js"></script>
+<script src="js/pages/auth.js"></script>
+<script src="js/pages/dashboard.js"></script>
+<script src="js/pages/course-detail.js"></script>
+<script src="js/pages/instructor.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

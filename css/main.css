@@ -1,0 +1,45 @@
+/*
+ * ========================================
+ *  Itqan E-Learning Platform
+ *  Main CSS Entry Point
+ *  All styles imported in dependency order
+ * ========================================
+ */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700;800&display=swap');
+
+/* 1. Design Tokens */
+@import './variables.css';
+
+/* 2. Reset & Base */
+@import './reset.css';
+@import './base.css';
+
+/* 3. Animations */
+@import './animations.css';
+
+/* 4. Shared Components */
+@import './components/buttons.css';
+@import './components/navbar.css';
+@import './components/cards.css';
+@import './components/forms.css';
+@import './components/footer.css';
+
+/* 5. Landing Page Sections */
+@import './sections/hero.css';
+@import './sections/categories.css';
+@import './sections/courses.css';
+@import './sections/how-it-works.css';
+@import './sections/testimonials.css';
+@import './sections/pricing.css';
+@import './sections/cta.css';
+
+/* 6. Page-Specific Styles */
+@import './pages/auth.css';
+@import './pages/dashboard.css';
+@import './pages/course-detail.css';
+@import './pages/instructor.css';
+
+/* 7. Responsive Overrides */
+@import './responsive.css';

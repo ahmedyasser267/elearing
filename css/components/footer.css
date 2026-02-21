@@ -1,0 +1,100 @@
+/* ========================================
+   FOOTER COMPONENT — Light Theme
+   ======================================== */
+.footer {
+    background: #F1F5F9;
+    color: var(--text-light);
+    padding: 60px 0 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+}
+
+.footer-brand .nav-logo {
+    margin-bottom: 16px;
+}
+
+.footer-brand p {
+    font-size: 0.88rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: var(--text-light);
+}
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-light);
+    transition: all var(--transition);
+}
+
+.footer-socials a:hover {
+    background: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+.footer-col h4 {
+    color: var(--text);
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-col a {
+    display: block;
+    padding: 5px 0;
+    font-size: 0.88rem;
+    color: var(--text-light);
+    transition: all var(--transition);
+}
+
+.footer-col a:hover {
+    color: var(--secondary);
+    padding-inline-start: 6px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    font-size: 0.82rem;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: var(--text-lighter);
+}
+
+.footer-bottom-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-bottom-links a {
+    color: var(--text-lighter);
+    transition: color var(--transition);
+}
+
+.footer-bottom-links a:hover { color: var(--secondary); }
+
+.footer-gold-bar {
+    height: 3px;
+    background: linear-gradient(90deg, var(--secondary), #60A5FA, var(--secondary));
+}

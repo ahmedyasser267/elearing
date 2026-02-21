@@ -1,0 +1,131 @@
+/* ========================================
+   TESTIMONIALS SECTION — Light Theme
+   ======================================== */
+.testimonials-section {
+    background: linear-gradient(160deg, #EFF6FF 0%, #F0F9FF 50%, #F8FAFC 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.testimonials-section .section-title { color: var(--primary); }
+.testimonials-section .section-subtitle { color: var(--text-light); }
+.testimonials-section .section-badge {
+    background: rgba(59, 130, 246, 0.08);
+    border-color: rgba(59, 130, 246, 0.15);
+}
+
+.testimonials-slider {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.testimonials-track {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.testimonial-slide {
+    min-width: 100%;
+    padding: 0 20px;
+}
+
+.testimonial-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 40px;
+    text-align: center;
+    box-shadow: var(--card-shadow);
+}
+
+.testimonial-quote {
+    font-size: 1.1rem;
+    color: var(--text);
+    line-height: 2;
+    margin-bottom: 24px;
+    font-style: italic;
+    position: relative;
+}
+
+.testimonial-quote::before {
+    content: '\201C';
+    font-size: 4rem;
+    color: var(--secondary);
+    position: absolute;
+    top: -20px;
+    right: -5px;
+    font-family: Georgia, serif;
+    line-height: 1;
+    opacity: 0.2;
+}
+
+[dir="ltr"] .testimonial-quote::before {
+    right: auto;
+    left: -5px;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.testimonial-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--white);
+}
+
+.testimonial-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-info h4 {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.testimonial-info p {
+    color: var(--secondary);
+    font-size: 0.8rem;
+}
+
+.testimonial-rating {
+    margin-top: 8px;
+}
+
+/* Slider Dots */
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.slider-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--border);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.slider-dot.active {
+    background: var(--secondary);
+    width: 28px;
+    border-radius: 5px;
+}

@@ -1,0 +1,20 @@
+{
+  "name": "itqan-elearning",
+  "version": "1.0.0",
+  "description": "Itqan - Premium Bilingual Arabic/English E-Learning Platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -l 3000",
+    "dev": "npx live-server --port=3000 --open=index.html"
+  },
+  "keywords": [
+    "elearning",
+    "arabic",
+    "education",
+    "lms",
+    "rtl"
+  ],
+  "author": "Itqan Team",
+  "license": "UNLICENSED",
+  "private": true
+}
